@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" href="favicon.ico/logo.png" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Tech Learning Web App - A comprehensive platform for technology education">
     <title>Tech Learning Web App</title>
@@ -17,6 +18,7 @@
                     <li><a href="#courses">Courses</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#contact">Contact</a></li>
+                    <li><a href="dashboard.html">Admin Panel</a></li>
                 </ul>
             </nav>
         </div>
@@ -28,36 +30,302 @@
                 <h2>Welcome to Tech Learning</h2>
                 <p>Master the latest technologies with our interactive learning platform</p>
                 <button class="cta-button">Start Learning</button>
+                <!-- Main page view count will be injected here by script.js -->
             </div>
         </section>
+
+        <!-- Featured Courses Carousel -->
+        <section class="featured-carousel">
+            <div class="container">
+                <h2>Featured Courses</h2>
+                <div class="carousel big-carousel">
+                    <div class="carousel-item active">
+                        <span class="carousel-icon">🟨</span>
+                        <h3><a href="https://www.youtube.com/watch?v=EerdGm-ehJQ" target="_blank">JavaScript Fundamentals</a></h3>
+                        <p>Kickstart your coding journey!</p>
+                    </div>
+                    <div class="carousel-item">
+                        <span class="carousel-icon">🎨</span>
+                        <h3><a href="https://alison.com/course/graphic-desig" target="_blank">Graphics Design</a></h3>
+                        <p>Unleash your creativity!</p>
+                    </div>
+                    <div class="carousel-item">
+                        <span class="carousel-icon">📈</span>
+                        <h3><a href="https://www.youtube.com/watch?v=j7gXepN1nJI" target="_blank">Digital Marketing</a></h3>
+                        <p>Grow your brand online!</p>
+                    </div>
+                    <div class="carousel-item">
+                        <span class="carousel-icon">🌐</span>
+                        <h3><a href="https://alison.com/course/introduction-to-web3" target="_blank">Web3 Basics</a></h3>
+                        <p>Explore the future of the web!</p>
+                    </div>
+                    <div class="carousel-item">
+                        <span class="carousel-icon">⚛️</span>
+                        <h3><a href="https://www.freecodecamp.org/news/learn-react-js-in-1-hour/" target="_blank">React Development</a></h3>
+                        <p>Build modern web applications!</p>
+                    </div>
+                    <div class="carousel-item">
+                        <span class="carousel-icon">🟩</span>
+                        <h3><a href="https://www.freecodecamp.org/news/introduction-to-nodejs/" target="_blank">Node.js Backend</a></h3>
+                        <p>Create powerful server-side apps!</p>
+                    </div>
+                    <button class="carousel-prev">&#8592;</button>
+                    <button class="carousel-next">&#8594;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <!-- Rating Section -->
+        <section class="rating-section">
+            <div class="container">
+                <h2>Rate Our Web App</h2>
+                <div class="rating-stars">
+                    <span class="star" data-value="1">&#9733;</span>
+                    <span class="star" data-value="2">&#9733;</span>
+                    <span class="star" data-value="3">&#9733;</span>
+                    <span class="star" data-value="4">&#9733;</span>
+                    <span class="star" data-value="5">&#9733;</span>
+                </div>
+                <p class="rating-message">Click a star to rate!</p>
+                <div class="rating-result" style="margin-top:1rem;"></div>
+            </div>
+        </section>
+
+        <!-- Quiz Modal Template -->
+        <div id="quiz-modal" class="quiz-modal" style="display:none;">
+            <div class="quiz-content">
+                <span class="close-quiz">&times;</span>
+                <h2>Course Quiz</h2>
+                <p>This is a sample quiz modal. Add your questions here!</p>
+                <button class="submit-quiz">Submit</button>
+            </div>
+        </div>
 
         <section id="courses" class="courses">
             <div class="container">
                 <h2>Available Courses</h2>
                 <div class="course-grid">
                     <div class="course-card">
-                        <h3>JavaScript Fundamentals</h3>
+                        <h3><a href="https://alison.com/course/introduction-to-html-and-css" class="course-link" target="_blank">HTML &amp; CSS</a></h3>
+                        <p>Build and style modern web pages</p>
+                        <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+                        <button class="course-button">Study for Free</button>
+                        <div class="social-share">
+                            <button title="Share on Twitter">🐦</button>
+                            <button title="Share on Facebook">📘</button>
+                        </div>
+                        <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3><a href="https://alison.com/course/graphic-design" class="course-link" target="_blank">Graphics Design</a></h3>
+                        <p>Master visual communication and creative design tools</p>
+                            <div class="progress-bar"><div class="progress" style="width: 60%"></div></div>
+                            <button class="course-button">Study for Free</button>
+                            <div class="social-share">
+                                <button title="Share on Twitter">🐦</button>
+                                <button title="Share on Facebook">📘</button>
+                            </div>
+                            <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3><a href="https://www.youtube.com/watch?v=j7gXepN1nJI" class="course-link" target="_blank">Digital Marketing</a></h3>
+                        <p>Learn strategies for online promotion and brand growth</p>
+                            <div class="progress-bar"><div class="progress" style="width: 40%"></div></div>
+                            <button class="course-button">Study for Free</button>
+                            <div class="social-share">
+                                <button title="Share on Twitter">🐦</button>
+                                <button title="Share on Facebook">📘</button>
+                            </div>
+                            <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3 ><a class="course-link" href="https://www.youtube.com/watch?v=3ZP1R0_t-00" target="_blank">Web3</a></h3>
+                        <p>Understand blockchain, decentralized apps, and crypto</p>
+                            <div class="progress-bar"><div class="progress" style="width: 20%"></div></div>
+                            <button class="course-button">Study for Free</button>
+                            <div class="social-share">
+                                <button title="Share on Twitter">🐦</button>
+                                <button title="Share on Facebook">📘</button>
+                            </div>
+                            <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3><a href="https://www.youtube.com/watch?v=EerdGm-ehJQ" class="course-link" target="_blank">JavaScript Fundamentals</a></h3>
                         <p>Learn the basics of JavaScript programming</p>
-                        <button class="course-button">Enroll</button>
+                            <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+                            <button class="course-button">Study for Free</button>
+                            <div class="social-share">
+                                <button title="Share on Twitter">🐦</button>
+                                <button title="Share on Facebook">📘</button>
+                            </div>
+                            <button class="quiz-button">Take Quiz</button>
                     </div>
                     <div class="course-card">
-                        <h3>React Development</h3>
+                        <h3><a href="favicon.ico/react.mp4" class="course-link" target="_blank">React Development</a></h3>
                         <p>Build modern web applications with React</p>
-                        <button class="course-button">Enroll</button>
+                            <div class="progress-bar"><div class="progress" style="width: 10%"></div></div>
+                            <button class="course-button">Study for Free</button>
+                            <div class="social-share">
+                                <button title="Share on Twitter">🐦</button>
+                                <button title="Share on Facebook">📘</button>
+                            </div>
+                            <button class="quiz-button">Take Quiz</button>
                     </div>
                     <div class="course-card">
-                        <h3>Node.js Backend</h3>
+                        <h3><a href="https://www.freecodecamp.org/news/introduction-to-nodejs/" class="course-link" target="_blank">Node.js Backend</a></h3>
                         <p>Create powerful server-side applications</p>
-                        <button class="course-button">Enroll</button>
+                            <div class="progress-bar"><div class="progress" style="width: 50%"></div></div>
+                            <button class="course-button">Study for Free</button>
+                            <div class="social-share">
+                                <button title="Share on Twitter">🐦</button>
+                                <button title="Share on Facebook">📘</button>
+                            </div>
+                            <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3><a href="https://pathunbound.com/wp-content/uploads/2023/06/Path-Unbound-School-of-UIUX-Design-Syllabus-2023.pdf" class="course-link" target="_blank">UI/UX Design</a></h3>
+                        <p>Design user-friendly and visually appealing interfaces</p>
+                            <div class="progress-bar"><div class="progress" style="width: 30%"></div></div>
+                            <button class="course-button">Study for Free</button>
+                            <div class="social-share">
+                                <button title="Share on Twitter">🐦</button>
+                                <button title="Share on Facebook">📘</button>
+                            </div>
+                            <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3><a href="https://alison.com/course/introduction-to-data-analysis" class="course-link" target="_blank">Data Analysis</a></h3>
+                        <p>Analyze and interpret complex data sets</p>
+                            <div class="progress-bar"><div class="progress" style="width: 70%"></div></div>
+                            <button class="course-button">Study for Free</button>
+                            <div class="social-share">
+                                <button title="Share on Twitter">🐦</button>
+                                <button title="Share on Facebook">📘</button>
+                            </div>
+                            <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3><a href="https://www.youtube.com/watch?v=gDZ6czwuQ18
+
+" class="course-link" target="_blank">Data Science</a></h3>
+                        <p>Extract insights and build predictive models</p>
+                            <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+                            <button class="course-button">Study for Free</button>
+                            <div class="social-share">
+                                <button title="Share on Twitter">🐦</button>
+                                <button title="Share on Facebook">📘</button>
+                            </div>
+                            <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3><a href="favicon.ico/python.mp4" class="course-link" target="_blank">Python Programming</a></h3>
+                        <p>Learn Python for web, data, and automation</p>
+                        <div class="progress-bar"><div class="progress" style="width: 60%"></div></div>
+                        <button class="course-button">Study for Free</button>
+                        <div class="social-share">
+                            <button title="Share on Twitter">🐦</button>
+                            <button title="Share on Facebook">📘</button>
+                        </div>
+                        <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3><a href=" https://www.youtube.com/watch?v=xTtL8E4LzTQ
+
+" class="course-link" target="_blank">Java Programming</a></h3>
+                        <p>Master Java for enterprise and mobile apps</p>
+                        <div class="progress-bar"><div class="progress" style="width: 40%"></div></div>
+                        <button class="course-button">Study for Free</button>
+                        <div class="social-share">
+                            <button title="Share on Twitter">🐦</button>
+                            <button title="Share on Facebook">📘</button>
+                        </div>
+                        <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3><a href="https://alison.com/course/introduction-to-c-plus-plus-programming-language" class="course-link" target="_blank">C++ Programming</a></h3>
+                        <p>Develop high-performance applications</p>
+                        <div class="progress-bar"><div class="progress" style="width: 20%"></div></div>
+                        <button class="course-button">Study for Free</button>
+                        <div class="social-share">
+                            <button title="Share on Twitter">🐦</button>
+                            <button title="Share on Facebook">📘</button>
+                        </div>
+                        <button class="quiz-button">Take Quiz</button>
+                    </div>
+                   
+                    <div class="course-card">
+                        <h3><a href="https://www.youtube.com/watch?v=7S_tz1z_5bA
+" class="course-link" target="_blank">SQL Databases</a></h3>
+                        <p>Manage and query relational databases</p>
+                        <div class="progress-bar"><div class="progress" style="width: 10%"></div></div>
+                        <button class="course-button">Study for Free</button>
+                        <div class="social-share">
+                            <button title="Share on Twitter">🐦</button>
+                            <button title="Share on Facebook">📘</button>
+                        </div>
+                        <button class="quiz-button">Take Quiz</button>
+                    </div>
+                    <div class="course-card">
+                        <h3><a href=" https://www.youtube.com/playlist?list=PL9ooVrP1hQOGPQVeapGsJCktzIO4DtI4_" class="course-link" target="_blank">Cybersecurity</a></h3>
+                        <p>Protect systems and data from threats</p>
+                        <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+                        <button class="course-button">Study for Free</button>
+                        <div class="social-share">
+                            <button title="Share on Twitter">🐦</button>
+                            <button title="Share on Facebook">📘</button>
+                        </div>
+                        <button class="quiz-button">Take Quiz</button>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>About Tech Learning</h2>
+                <p>
+                    Tech Learning is a modern web platform designed to help you master the latest technologies and digital skills. Our curated courses cover everything from programming and design to marketing and blockchain, making learning accessible and engaging for everyone.
+                </p>
+                <ul class="about-list">
+                    <li>✔️ Free, high-quality resources and tutorials</li>
+                    <li>✔️ Interactive quizzes and progress tracking</li>
+                    <li>✔️ Community-driven ratings and feedback</li>
+                    <li>✔️ Admin dashboard for analytics</li>
+                    <li>✔️ Regularly updated with new content</li>
+                </ul>
+                <p>
+                    Whether you're a beginner or an experienced professional, Tech Learning empowers you to grow your skills and achieve your goals in the digital world.
+                </p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Contact & Connect</h2>
+                <p>Reach out or connect with us on your favorite platforms!</p>
+                <ul class="contact-list">
+                    <li><span class="contact-icon">💬</span> <strong>WhatsApp:</strong> <a href="https://wa.me/2349079039660" target="_blank">09079039660</a></li>
+                    <li><span class="contact-icon">✉️</span> <strong>Email:</strong> <a href="mailto:chineokotu@email.com">@email.com</a></li>
+                    <li><span class="contact-icon">🐙</span> <strong>GitHub:</strong> <a href="https://github.com/chineduokotu" target="_blank">github</a></li>
+                    <li><span class="contact-icon">🌐</span> <strong>Portfolio:</strong> <a href="https://co-mag-tech-portfolio.vercel.app" target="_blank">visit my portfolio</a></li>
+                    <li><span class="contact-icon">🔗</span> <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/chinedu-okotu-5630a533b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">linkedin</a></li>
+                    <li><span class="contact-icon">🎵</span> <strong>TikTok:</strong> <a href="https://www.tiktok.com/@script.guru6?_r=1&_d=ei1i6eb247k3ee&sec_uid=MS4wLjABAAAAbYT91sAAGa9JyrU2SR0uYhUOKoFwGwaA4b2YuYuV1zetqN9BYkqgHPiCEFOvKbxZ&share_author_id=7452683378904122374&sharer_language=en&source=h5_m&u_code=ei1i6mg5cic574&ug_btm=b8727,b0&social_share_type=4&utm_source=copy&sec_user_id=MS4wLjABAAAAbYT91sAAGa9JyrU2SR0uYhUOKoFwGwaA4b2YuYuV1zetqN9BYkqgHPiCEFOvKbxZ&tt_from=copy&utm_medium=ios&utm_campaign=client_share&enable_checksum=1&user_id=7452683378904122374&share_link_id=F8526A1A-B6B2-44E1-98A3-09799E8EF822&share_app_id=1233" target="_blank">follow on tiktok</a></li>
+                    <li><span class="contact-icon">📄</span> <strong>Resume:</strong> <a href="https://comagtech-resume.tiiny.site" target="_blank"> Resume</a></li>
+                </ul>
             </div>
         </section>
     </main>
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 Tech Learning Web App. All rights reserved.</p>
+            <p>&copy; 2025 CoMagTech Learning Web App. All rights reserved.</p>
+            <!-- Newsletter Signup -->
+            <form class="newsletter-form">
+                <label for="newsletter-email">Subscribe to our newsletter:</label>
+                <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
         </div>
     </footer>
 

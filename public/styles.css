@@ -1,3 +1,255 @@
+/* Rating Stars Styles */
+.rating-section {
+    background: #f8f9fa;
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+.rating-stars {
+    font-size: 2.5rem;
+    margin: 1rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+.rating-stars .star {
+    cursor: pointer;
+    color: #ccc;
+    transition: color 0.2s;
+}
+.rating-message {
+    color: #3498db;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+.rating-result {
+    color: #27ae60;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+/* Carousel Styles */
+.featured-carousel {
+    background: #f0f8ff;
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+}
+.carousel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+.carousel-item {
+    display: none;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 2rem;
+    min-width: 250px;
+    text-align: center;
+}
+.carousel-item.active {
+    display: block;
+}
+.carousel-prev, .carousel-next {
+    background: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+}
+.carousel-prev:hover, .carousel-next:hover {
+    background: #2980b9;
+}
+.big-carousel {
+    width: 100%;
+    max-width: 900px;
+    margin: 2rem auto;
+    min-height: 320px;
+    font-size: 1.3rem;
+}
+.big-carousel .carousel-item {
+    min-width: 400px;
+    max-width: 700px;
+    padding: 3rem 2rem;
+    font-size: 1.5rem;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+.big-carousel .carousel-prev, .big-carousel .carousel-next {
+    width: 60px;
+    height: 60px;
+    font-size: 2.2rem;
+}
+.carousel-img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    background: #fff;
+}
+.carousel-icon {
+    font-size: 4rem;
+    display: block;
+    margin: 0 auto 1rem auto;
+    text-align: center;
+}
+
+/* Testimonials Styles */
+.testimonials {
+    background: #f8f9fa;
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+}
+.testimonial-grid {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.testimonial {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 1.5rem;
+    max-width: 300px;
+    font-style: italic;
+}
+.testimonial span {
+    display: block;
+    margin-top: 1rem;
+    font-weight: bold;
+    color: #3498db;
+}
+
+/* Quiz Modal Styles */
+.quiz-modal {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+.quiz-content {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    min-width: 300px;
+    max-width: 90vw;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    text-align: center;
+}
+.close-quiz {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 2rem;
+    color: #e74c3c;
+    cursor: pointer;
+}
+.submit-quiz {
+    background: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 25px;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+.submit-quiz:hover {
+    background: #2980b9;
+}
+
+/* Progress Bar Styles */
+.progress-bar {
+    background: #e0e0e0;
+    border-radius: 5px;
+    height: 10px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+.progress {
+    background: #27ae60;
+    height: 100%;
+    border-radius: 5px;
+    width: 0;
+}
+
+/* Social Share Styles */
+.social-share {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    margin: 1rem 0;
+}
+.social-share button {
+    background: #f0f0f0;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.social-share button:hover {
+    background: #3498db;
+    color: #fff;
+}
+
+/* Quiz Button Styles */
+.quiz-button {
+    background: #f39c12;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 20px;
+    margin-top: 0.5rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.quiz-button:hover {
+    background: #e67e22;
+}
+
+/* Newsletter Form Styles */
+.newsletter-form {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+.newsletter-form input[type="email"] {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+.newsletter-form button {
+    background: #27ae60;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 20px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+.newsletter-form button:hover {
+    background: #219150;
+}
 /* Tech Learning Web App - Global Styles */
 
 * {
@@ -153,6 +405,95 @@ body {
 
 .course-button:hover {
     background-color: #c0392b;
+}
+
+/* About Section Styles */
+.about-section {
+    background: #fff;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.about-section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+}
+.about-section p {
+    font-size: 1.15rem;
+    color: #555;
+    margin-bottom: 1.2rem;
+    text-align: center;
+}
+.about-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem auto 1.5rem auto;
+    max-width: 500px;
+}
+.about-list li {
+    font-size: 1.1rem;
+    color: #27ae60;
+    margin-bottom: 0.7rem;
+    text-align: left;
+    padding-left: 1.2rem;
+    position: relative;
+}
+.about-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.3rem;
+}
+
+/* Contact Section Styles */
+.contact-section {
+    background: #f8f9fa;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.contact-section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+}
+.contact-section p {
+    font-size: 1.15rem;
+    color: #555;
+    margin-bottom: 1.2rem;
+    text-align: center;
+}
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem auto 1.5rem auto;
+    max-width: 500px;
+}
+.contact-list li {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin-bottom: 0.7rem;
+    text-align: left;
+    padding-left: 1.2rem;
+    position: relative;
+}
+.contact-list a {
+    color: #3498db;
+    text-decoration: none;
+    word-break: break-all;
+}
+.contact-list a:hover {
+    text-decoration: underline;
+}
+.contact-icon {
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+    vertical-align: middle;
 }
 
 /* Footer */

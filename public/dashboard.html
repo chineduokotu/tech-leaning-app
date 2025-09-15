@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ratings Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .dashboard-container { max-width: 500px; margin: 3rem auto; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); padding: 2rem; }
+        .dashboard-title { text-align: center; margin-bottom: 2rem; }
+        .dashboard-table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        .dashboard-table th, .dashboard-table td { border: 1px solid #eee; padding: 0.5rem; text-align: center; }
+        .dashboard-table th { background: #f0f8ff; }
+        .dashboard-prompt { text-align: center; margin-bottom: 1rem; }
+        .dashboard-input { padding: 8px 12px; border-radius: 5px; border: 1px solid #ccc; }
+        .dashboard-btn { background: #3498db; color: #fff; border: none; border-radius: 5px; padding: 8px 20px; cursor: pointer; margin-left: 0.5rem; }
+        .dashboard-btn:hover { background: #2980b9; }
+        .dashboard-error { color: #e74c3c; text-align: center; margin-top: 1rem; }
+        .shake {
+            animation: shake 0.3s;
+        }
+        @keyframes shake {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            50% { transform: translateX(5px); }
+            75% { transform: translateX(-5px); }
+            100% { transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <h2 class="dashboard-title">Ratings Dashboard</h2>
+        <div class="dashboard-prompt">
+            <input type="password" id="dashboard-password" class="dashboard-input" placeholder="Enter password">
+            <button id="dashboard-login" class="dashboard-btn">Login</button>
+        </div>
+        <div id="dashboard-error" class="dashboard-error"></div>
+        <div id="dashboard-content" style="display:none;">
+            <table class="dashboard-table">
+                <thead>
+                    <tr><th>Rating</th><th>Timestamp</th></tr>
+                </thead>
+                <tbody id="dashboard-ratings"></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="dashboard.js">
+  
+    </script>
+</body>
+</html>
