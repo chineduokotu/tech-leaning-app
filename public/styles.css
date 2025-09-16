@@ -35,7 +35,7 @@
 }
 .carousel {
     position: relative;
-    display: flex;
+    display: column;
     align-items: center;
     justify-content: center;
     gap: 2rem;
@@ -47,6 +47,8 @@
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
     padding: 2rem;
     min-width: 250px;
+    text-align: center;
+    text-align:center;
     text-align: center;
 }
 .carousel-item.active {
