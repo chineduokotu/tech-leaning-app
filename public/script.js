@@ -6,6 +6,16 @@
  */
 
 document.addEventListener('DOMContentLoaded', function() {
+    // Track main view for new users only
+    if (!localStorage.getItem('mainViewTracked')) {
+        fetch('/api/main-view', { method: 'POST' })
+            .then(res => res.json())
+            .then(data => {
+                localStorage.setItem('mainViewTracked', 'true');
+                console.log('Main view tracked:', data.views);
+            })
+            .catch(err => console.error('Error tracking main view:', err));
+    }
     // Initialize rating stars
     initRatingStars();
     // Smooth scrolling for navigation links
